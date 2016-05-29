@@ -13,10 +13,35 @@ For users, MakerShades aims to provide
 * The best form of such a tool in all of Steam. None exist today.
 
 Some stakes in the ground:
-* The interface should be entirely native to touch-enabled, room-scale VR available on HTC Vive.
-
+* There should be no/minimal UI. The interface should be entirely native to touch-enabled, room-scale VR available on HTC Vive.
+* It should look awesome. There is a relatively small amount of content being displayed. Thus, we should take advantage of this to maximize visual fidelity.
 
 For me (xndr), with this project, I would like to:
 * Learn the fundamentals of development on the Unreal engine
 * Gain an early understanding of VR and build a foothold in the VR application market.
 * Create a useful tool for me and many other 3d printers.
+
+## Discussion
+Current tools for 3d printers are simplified extensions of 3d modeling/manufacturing tools. They offer a virtualized view of the build place and the object to be printed, allowing for adjustment prior to printing. While effective, this could be much better with a “print preview” in VR.
+
+By creating a more robust VR print preview, I believe we can provide delight and great benefit to 3d printers and 3d modelers looking to better visualize their work leveraging the capabilities of the Unreal engine. The key of this application will be it’s simplicity and bare functions of showcasing the object via VR only, ideally leveraging touch controllers.
+
+### Engine features needed
+Leveraging the Unreal engine will allow many of the engine’s built in features to be made use of for free. Technically, this is a fairly simple application; it (may) converts a file format, and then loads a file into the engine to be displayed.
+
+Where possible, we will use base-engine functionality for key features, including:
+* Rendering of content
+* Handling of the game-loop
+* Physics (if enabled)
+* Networking (for multiplayer modes)
+* Interactivity/Controls (including, hopefully, VR)
+
+New functionality needed include:
+* File conversion (STL->OBJ)
+* Representing the stage and the mesh with appropriate VR interactivity.
+
+Development
+Primary Documentation: https://goo.gl/BRNGEQ
+Github: https://github.com/skyrien/MakerShades
+
+
